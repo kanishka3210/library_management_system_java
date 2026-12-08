@@ -37,6 +37,8 @@ Library_ManagementSystem/
 │   └── LibraryServiceTest.java      # Service test class
 ├── .gitignore
 └── README.md
+
+
 Prerequisites
 Java Development Kit (JDK): JDK 11 or JDK 17+ installed and available on PATH (javac and java).
 
@@ -88,4 +90,4 @@ Windows javac wildcard error: Pass explicit .java file paths or a source file li
 
 MySQL 8.0 CHECK constraints: database/schema.sql uses table-level CHECK constraints compatible with MySQL 8.0 (such as available <= quantity).
 
-Duplicate admin entry (Error 1062): If admin is already present in users, avoid re-running a plain INSERT for 'admin' or use INSERT IGNORE.
+Duplicate admin entry (Error 1062): If admin is already present in users, avoid re-running a plain INSERT for 'admin' or use INSERT IGNORE
