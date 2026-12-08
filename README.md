@@ -1,4 +1,4 @@
-Management System (Java Swing + JDBC + MySQL)
+# Library Management System (Java Swing + JDBC + MySQL)
 
 A desktop Library Management System built with **Java SE (Swing)**, **JDBC**, and **MySQL 8.0** using a layered GUI–Service–DAO architecture under `com.library.*`. It supports role-based login (`ADMIN` / `LIBRARIAN`), full book and member management, book borrow/return transactions with automatic availability updates, live dashboard metrics, and reporting.
 
@@ -89,21 +89,3 @@ Windows javac wildcard error: Pass explicit .java file paths or a source file li
 MySQL 8.0 CHECK constraints: database/schema.sql uses table-level CHECK constraints compatible with MySQL 8.0 (such as available <= quantity).
 
 Duplicate admin entry (Error 1062): If admin is already present in users, avoid re-running a plain INSERT for 'admin' or use INSERT IGNORE.
-
-
----
-
-### 2. What Has to Be Pushed to GitHub
-
-Push your updated `README.md` (along with the project files already tracked in your repository—`.gitignore`, `database/`, `docs/`, `lib/`, `src/`, and `tests/`) to the `main` branch of `[https://github.com/kanishka3210/library_management_system_java.git](https://github.com/kanishka3210/library_management_system_java.git)`[cite: 3].
-
----
-
-### 3. Commands & Commit Message to Push to GitHub
-
-Save `README.md` (`Ctrl + S`), then run these commands in `D:\Library_ManagementSystem>`:
-
-```bat
-git add README.md
-git commit -m "Update README.md with complete documentation"
-git push origin main
